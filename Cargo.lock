@@ -2437,7 +2437,7 @@ dependencies = [
  "argon2",
  "base64 0.22.1",
  "hmac",
- "rand 0.8.8",
+ "rand 0.10.4",
  "serde",
  "sha2",
  "thiserror 2.0.21",
